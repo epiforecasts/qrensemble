@@ -10,7 +10,10 @@ Authors@R:
      person(given = "Sam Abbott",
             role = c("aut"),
             email = "contact@samabbott.co.uk",
-            comment = c(ORCID = "0000-0001-8057-8037")))
+            comment = c(ORCID = "0000-0001-8057-8037")),
+     person(given = "Chen-Yang",
+            family = "Su",
+            role = "ctb"))
 Description: Performs quantile regression average
 Depends:
     R (>= 4.1.0)
