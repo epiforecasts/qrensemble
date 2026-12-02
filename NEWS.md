@@ -1,5 +1,8 @@
 # qrensemble (development version)
 
+- Fixed forecast alignment in `qra_preprocess_forecasts()` when forecast units
+  or models appear in different orders (#51).
+
 # qrensemble 0.1.4
 
 - Updated to be compatible with scoringutils 2.x
